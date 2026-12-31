@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirana Price List</title>
+</head>
+<body>
+    <h1>Kirana Price List</h1>
+    <form id="stock">
+        <input type="text" id="itemname" placeholder="Enter item name" required>
+        <input type="number" id="shelfq" placeholder="New shelf quantity" min="0" required>
+        <button type="submit">Update Stock</button>
+    </form>
+    <p id="message"></p>
+    <input id="delete" type="text" placeholder="Enter item remove">
+    <button id="delbtn">Delete</button>
+    <button id="add">Add</button>
+    <button id="remove">Remove Last</button>
+    <div id="pricelist"></div>
+    <script src="k_price_04.js" defer></script>
+</body>
+</html>
