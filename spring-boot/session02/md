@@ -1,0 +1,8 @@
+1.
+<p>In `HardwareShopApi`, create a `Product` class in package `com.shopdesk.hardwareshopapi.model` (fields `id` long, `productName` String, `category` String, `quantity` int, `unitPrice` int in ₹; a no-argument constructor, getters and setters). Create `ProductController` in package `com.shopdesk.hardwareshopapi.controller` with `@RestController` and `@RequestMapping("/api/products")`, holding 5 sample products in an `ArrayList`, and make `GET /api/products` return them as JSON.</p>
+2.
+<p>Add `GET /api/products/{id}` to `ProductController` using `@PathVariable` so it returns the product with that id, or status 404 with an empty body when no product has that id. Test in your browser with ids 1, 3 and 99. Hint: Return `ResponseEntity<Product>` and use `ResponseEntity.ok(product)` and `ResponseEntity.notFound().build()`.</p>
+3.
+<p>Add `POST /api/products` using `@PostMapping` and `@RequestBody` so a client can add a product sent as JSON. Ignore any id in the JSON: assign the next id from a counter field, add the product to the list and return it with status 201. Send a Plumbing product from Postman, then check that `GET /api/products` lists 6 products. Hint: `ResponseEntity.status(HttpStatus.CREATED).body(product)` builds the 201 response.</p>
+4.
+<p>Finish `ProductController` by adding `PUT /api/products/{id}`, which replaces that product's fields from the JSON body and returns it, and `DELETE /api/products/{id}`, which removes the product and returns status 204; both return 404 for an unknown id. In Postman, change product 2's unit price to ₹450, delete product 5, delete it again, and then get all products. Constraint: Keep the list in memory; do not use a database yet.</p>
