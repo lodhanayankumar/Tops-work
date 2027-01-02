@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Shop</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b64;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 800px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .card h2 {
+            color: #2563eb;
+        }
+
+        .price {
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Hardware Shop</h1>
+    <div class="products">
+        <div class="card">
+            <h2>Laptop</h2>
+            <p>Category: Electronics</p>
+            <p>Quantity: 10</p>
+            <p class="price">Price: ₹55000</p>
+        </div>
+        <div class="card">
+            <h2>Keyboard</h2>
+            <p>Category: Accessories</p>
+            <p>Quantity: 25</p>
+            <p class="price">Price: ₹1200</p>
+        </div>
+        <div class="card">
+            <h2>Mouse</h2>
+            <p>Category: Accessories</p>
+            <p>Quantity: 30</p>
+            <p class="price">Price: ₹600</p>
+        </div>
+        <div class="card">
+            <h2>Monitor</h2>
+            <p>Category: Electronics</p>
+            <p>Quantity: 15</p>
+            <p class="price">Price: ₹12000</p>
+        </div>
+    </div>
+</body>
+</html>
