@@ -1,0 +1,125 @@
+
+HARDWARE SHOP API - SESSION 3 TEST LOG
+
+Project: HardwareShopApi
+Database: hardware_db
+Server Port: 8080
+
+----------------------------------
+PRODUCT INSERTION
+----------------------------------
+
+POST /api/products
+Product: Hammer
+Status: 201 CREATED
+
+POST /api/products
+Product: Screwdriver
+Status: 201 CREATED
+
+POST /api/products
+Product: Wall Paint
+Status: 201 CREATED
+
+POST /api/products
+Product: Paint Brush
+Status: 201 CREATED
+
+POST /api/products
+Product: PVC Pipe
+Status: 201 CREATED
+
+POST /api/products
+Product: Water Tap
+Status: 201 CREATED
+
+
+SELL PRODUCT TEST
+----------------------------------
+
+PUT /api/products/1/sell/5
+Status: 200 OK
+Remaining stock: 15
+
+PUT /api/products/2/sell/10
+Status: 200 OK
+Remaining stock: 40
+
+
+GET ALL PRODUCTS
+----------------------------------
+
+GET /api/products
+Status: 200 OK
+
+
+APPLICATION RESTART TEST
+----------------------------------
+
+Application restarted successfully.
+
+GET /api/products
+Status: 200 OK
+
+All six products persisted in MySQL.
+
+
+FINAL JSON LIST
+----------------------------------
+
+[
+  {
+    "id": 1,
+    "productName": "Hammer",
+    "category": "Tools",
+    "quantity": 15,
+    "unitPrice": 250
+  },
+  {
+    "id": 2,
+    "productName": "Screwdriver",
+    "category": "Tools",
+    "quantity": 40,
+    "unitPrice": 350
+  },
+  {
+    "id": 3,
+    "productName": "Wall Paint",
+    "category": "Paint",
+    "quantity": 30,
+    "unitPrice": 1200
+  },
+  {
+    "id": 4,
+    "productName": "Paint Brush",
+    "category": "Paint",
+    "quantity": 100,
+    "unitPrice": 80
+  },
+  {
+    "id": 5,
+    "productName": "PVC Pipe",
+    "category": "Plumbing",
+    "quantity": 40,
+    "unitPrice": 200
+  },
+  {
+    "id": 6,
+    "productName": "Water Tap",
+    "category": "Plumbing",
+    "quantity": 25,
+    "unitPrice": 500
+  }
+]
+
+----------------------------------
+FINAL RESULT
+----------------------------------
+
+Six products added successfully.
+Two products sold successfully.
+GET API tested successfully.
+Application restart tested successfully.
+MySQL data persistence verified.
+
+
